@@ -1,0 +1,11 @@
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\bin\Debug\net9.0\Entities.deps.json
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\bin\Debug\net9.0\Entities.dll
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\bin\Debug\net9.0\Entities.pdb
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\Entities.AssemblyInfoInputs.cache
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\Entities.AssemblyInfo.cs
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\Entities.csproj.CoreCompileInputs.cache
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\Entities.dll
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\refint\Entities.dll
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\Entities.pdb
+D:\c#\WinowsProjects\CrudWindowsProject\Entities\obj\Debug\net9.0\ref\Entities.dll

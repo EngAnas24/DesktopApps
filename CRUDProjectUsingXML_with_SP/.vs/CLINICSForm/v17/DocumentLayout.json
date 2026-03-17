@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|d:\\c#\\desktop_apps\\crudprojectusingxml_with_sp\\clinicsform\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|solutionrelative:clinicsform\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\clinicsform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|solutionrelative:clinicsform\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|d:\\c#\\desktop_apps\\crudprojectusingxml_with_sp\\clinicsform\\tousercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|solutionrelative:clinicsform\\tousercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\clinicsform\\testusercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|solutionrelative:clinicsform\\testusercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\clinicsform\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3FDCEFFE-F225-4A04-96EA-8101439FAC1E}|CLINICSForm\\CLINICSForm.csproj|solutionrelative:clinicsform\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\Form2.cs",
+              "RelativeDocumentMoniker": "CLINICSForm\\Form2.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\Form2.cs",
+              "RelativeToolTip": "CLINICSForm\\Form2.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T20:34:29.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ToUserControl.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\ToUserControl.cs",
+              "RelativeDocumentMoniker": "CLINICSForm\\ToUserControl.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\ToUserControl.cs [Design]",
+              "RelativeToolTip": "CLINICSForm\\ToUserControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:12:04.675Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestUserControls.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\TestUserControls.cs",
+              "RelativeDocumentMoniker": "CLINICSForm\\TestUserControls.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CLINICSForm\\CLINICSForm\\TestUserControls.cs [Design]",
+              "RelativeToolTip": "..\\CLINICSForm\\CLINICSForm\\TestUserControls.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:12:03.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\Form3.cs",
+              "RelativeDocumentMoniker": "CLINICSForm\\Form3.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CLINICSForm\\CLINICSForm\\Form3.cs [Design]",
+              "RelativeToolTip": "..\\CLINICSForm\\CLINICSForm\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:11:56.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\Form1.cs",
+              "RelativeDocumentMoniker": "CLINICSForm\\Form1.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CRUDProjectUsingXML_with_SP\\CLINICSForm\\Form1.cs [Design]",
+              "RelativeToolTip": "CLINICSForm\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T19:11:52.326Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

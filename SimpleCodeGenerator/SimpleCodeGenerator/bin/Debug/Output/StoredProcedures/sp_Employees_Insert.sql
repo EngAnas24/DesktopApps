@@ -1,0 +1,5 @@
+CREATE PROCEDURE sp_Employees_Insert
+AS
+BEGIN
+INSERT INTO Employees VALUES (...)
+END

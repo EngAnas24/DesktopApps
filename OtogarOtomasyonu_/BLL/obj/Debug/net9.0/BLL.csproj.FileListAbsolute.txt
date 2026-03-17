@@ -1,0 +1,17 @@
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.csproj.AssemblyReference.cache
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.AssemblyInfoInputs.cache
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.AssemblyInfo.cs
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.csproj.CoreCompileInputs.cache
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\bin\Debug\net9.0\BLL.deps.json
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\bin\Debug\net9.0\BLL.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\bin\Debug\net9.0\BLL.pdb
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\bin\Debug\net9.0\DAL.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\bin\Debug\net9.0\Entities.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\bin\Debug\net9.0\DAL.pdb
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\bin\Debug\net9.0\Entities.pdb
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.csproj.Up2Date
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\refint\BLL.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\BLL.pdb
+D:\c#\WinowsProjects\OtogarOtomasyonu_\BLL\obj\Debug\net9.0\ref\BLL.dll

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AdminGirisFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminGuzergahYonetimiFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminKayitFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminOtobusYonetimiFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminSeferYonetimiFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AnaSayfaFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KayitOlFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="KullanciGirisFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

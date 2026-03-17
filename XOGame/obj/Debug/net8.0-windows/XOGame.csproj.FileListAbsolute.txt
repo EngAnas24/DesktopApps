@@ -1,0 +1,16 @@
+D:\c#\ProgramlamaAdvicesProjects\XOGame\bin\Debug\net8.0-windows\XOGame.exe
+D:\c#\ProgramlamaAdvicesProjects\XOGame\bin\Debug\net8.0-windows\XOGame.deps.json
+D:\c#\ProgramlamaAdvicesProjects\XOGame\bin\Debug\net8.0-windows\XOGame.runtimeconfig.json
+D:\c#\ProgramlamaAdvicesProjects\XOGame\bin\Debug\net8.0-windows\XOGame.dll
+D:\c#\ProgramlamaAdvicesProjects\XOGame\bin\Debug\net8.0-windows\XOGame.pdb
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.XOGame.resources
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.csproj.GenerateResource.cache
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.AssemblyInfoInputs.cache
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.AssemblyInfo.cs
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.csproj.CoreCompileInputs.cache
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.dll
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\refint\XOGame.dll
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.pdb
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\XOGame.genruntimeconfig.cache
+D:\c#\ProgramlamaAdvicesProjects\XOGame\obj\Debug\net8.0-windows\ref\XOGame.dll

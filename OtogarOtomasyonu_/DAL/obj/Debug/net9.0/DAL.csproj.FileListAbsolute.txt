@@ -1,0 +1,15 @@
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.csproj.AssemblyReference.cache
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.AssemblyInfoInputs.cache
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.AssemblyInfo.cs
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.csproj.CoreCompileInputs.cache
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\bin\Debug\net9.0\DAL.deps.json
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\bin\Debug\net9.0\DAL.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\bin\Debug\net9.0\DAL.pdb
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\bin\Debug\net9.0\Entities.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\bin\Debug\net9.0\Entities.pdb
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.csproj.Up2Date
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\refint\DAL.dll
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\DAL.pdb
+D:\c#\WinowsProjects\OtogarOtomasyonu_\DAL\obj\Debug\net9.0\ref\DAL.dll

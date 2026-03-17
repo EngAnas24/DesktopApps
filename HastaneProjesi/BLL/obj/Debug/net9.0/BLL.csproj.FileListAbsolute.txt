@@ -1,0 +1,12 @@
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\BLL.AssemblyInfoInputs.cache
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\BLL.AssemblyInfo.cs
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\BLL.csproj.CoreCompileInputs.cache
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\BLL.csproj.AssemblyReference.cache
+D:\c#\WinowsProjects\HastaneProjesi\BLL\bin\Debug\net9.0\BLL.deps.json
+D:\c#\WinowsProjects\HastaneProjesi\BLL\bin\Debug\net9.0\BLL.dll
+D:\c#\WinowsProjects\HastaneProjesi\BLL\bin\Debug\net9.0\BLL.pdb
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\BLL.dll
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\refint\BLL.dll
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\BLL.pdb
+D:\c#\WinowsProjects\HastaneProjesi\BLL\obj\Debug\net9.0\ref\BLL.dll

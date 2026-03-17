@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33886237-A6F8-430E-9E38-5C3B5ACF6D92}|CrudWindowsProject\\CrudWindowsProject.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\crudwindowsproject\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33886237-A6F8-430E-9E38-5C3B5ACF6D92}|CrudWindowsProject\\CrudWindowsProject.csproj|solutionrelative:crudwindowsproject\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33886237-A6F8-430E-9E38-5C3B5ACF6D92}|CrudWindowsProject\\CrudWindowsProject.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\crudwindowsproject\\products.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33886237-A6F8-430E-9E38-5C3B5ACF6D92}|CrudWindowsProject\\CrudWindowsProject.csproj|solutionrelative:crudwindowsproject\\products.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33886237-A6F8-430E-9E38-5C3B5ACF6D92}|CrudWindowsProject\\CrudWindowsProject.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\crudwindowsproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33886237-A6F8-430E-9E38-5C3B5ACF6D92}|CrudWindowsProject\\CrudWindowsProject.csproj|solutionrelative:crudwindowsproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\dll\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|solutionrelative:dll\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384598C0-B660-46B1-B01D-9BDBB0F6C543}|BLL\\BLL.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384598C0-B660-46B1-B01D-9BDBB0F6C543}|BLL\\BLL.csproj|solutionrelative:bll\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384598C0-B660-46B1-B01D-9BDBB0F6C543}|BLL\\BLL.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\bll\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384598C0-B660-46B1-B01D-9BDBB0F6C543}|BLL\\BLL.csproj|solutionrelative:bll\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\dll\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|solutionrelative:dll\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\dll\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|solutionrelative:dll\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B4447B-DD65-4874-BEA3-ABA2B11B22DB}|Entities\\Entities.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B4447B-DD65-4874-BEA3-ABA2B11B22DB}|Entities\\Entities.csproj|solutionrelative:entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\dll\\dll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|solutionrelative:dll\\dll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99B4447B-DD65-4874-BEA3-ABA2B11B22DB}|Entities\\Entities.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\entities\\common\\baseentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99B4447B-DD65-4874-BEA3-ABA2B11B22DB}|Entities\\Entities.csproj|solutionrelative:entities\\common\\baseentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|d:\\c#\\winowsprojects\\crudwindowsproject\\dll\\migrations\\20251216145142_intialtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42812357-0112-4E2B-AB1E-F814DDFEA35E}|DLL\\DLL.csproj|solutionrelative:dll\\migrations\\20251216145142_intialtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251216145142_IntialTable.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\Migrations\\20251216145142_IntialTable.cs",
+              "RelativeDocumentMoniker": "DLL\\Migrations\\20251216145142_IntialTable.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\Migrations\\20251216145142_IntialTable.cs",
+              "RelativeToolTip": "DLL\\Migrations\\20251216145142_IntialTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:51:43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\BLL\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ProductService.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\BLL\\Services\\ProductService.cs",
+              "RelativeToolTip": "BLL\\Services\\ProductService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAywCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:28:06.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\BLL\\IServices\\IProductService.cs",
+              "RelativeDocumentMoniker": "BLL\\IServices\\IProductService.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\BLL\\IServices\\IProductService.cs",
+              "RelativeToolTip": "BLL\\IServices\\IProductService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:26:42.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "DLL\\Repository\\Repository.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\Repository\\Repository.cs",
+              "RelativeToolTip": "DLL\\Repository\\Repository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAADQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:24:57.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\IRepository\\IRepository.cs",
+              "RelativeDocumentMoniker": "DLL\\IRepository\\IRepository.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\IRepository\\IRepository.cs",
+              "RelativeToolTip": "DLL\\IRepository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:23:11.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DLL.csproj",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\DLL.csproj",
+              "RelativeDocumentMoniker": "DLL\\DLL.csproj",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\DLL.csproj",
+              "RelativeToolTip": "DLL\\DLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T14:14:25.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseEntities.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\Entities\\Common\\BaseEntities.cs",
+              "RelativeDocumentMoniker": "Entities\\Common\\BaseEntities.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\Entities\\Common\\BaseEntities.cs",
+              "RelativeToolTip": "Entities\\Common\\BaseEntities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:13:35.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Entities\\Product.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\Entities\\Product.cs",
+              "RelativeToolTip": "Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:12:47.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DLL\\AppDbContext.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\DLL\\AppDbContext.cs",
+              "RelativeToolTip": "DLL\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:11:24.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\CrudWindowsProject\\Program.cs",
+              "RelativeDocumentMoniker": "CrudWindowsProject\\Program.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\CrudWindowsProject\\Program.cs",
+              "RelativeToolTip": "CrudWindowsProject\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAYwA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:06:47.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\CrudWindowsProject\\Products.cs",
+              "RelativeDocumentMoniker": "CrudWindowsProject\\Products.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\CrudWindowsProject\\Products.cs",
+              "RelativeToolTip": "CrudWindowsProject\\Products.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwBkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:06:14.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\CrudWindowsProject\\Products.Designer.cs",
+              "RelativeDocumentMoniker": "CrudWindowsProject\\Products.Designer.cs",
+              "ToolTip": "D:\\c#\\WinowsProjects\\CrudWindowsProject\\CrudWindowsProject\\Products.Designer.cs*",
+              "RelativeToolTip": "CrudWindowsProject\\Products.Designer.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowEQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T14:05:23.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

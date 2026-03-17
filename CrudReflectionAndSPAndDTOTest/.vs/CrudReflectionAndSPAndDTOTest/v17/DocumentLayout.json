@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\crudreflectionandspanddtotest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\sqlcommandsextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\sqlcommandsextention.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|d:\\c#\\desktop_apps\\crudreflectionandspanddtotest\\crudreflectionandspanddtotest\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{891D18FD-8DAC-45E5-9851-1111769C80EF}|CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest.csproj|solutionrelative:crudreflectionandspanddtotest\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SqlHelper.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\SqlHelper.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\SqlHelper.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\SqlHelper.cs",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\SqlHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T20:52:43.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Form1.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\Form1.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Form1.cs",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\Form1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAASwBoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T20:46:19.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\UserRepository.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\UserRepository.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\UserRepository.cs",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\UserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T20:55:44.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mapping.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Mapping.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\Mapping.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Mapping.cs",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\Mapping.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:37:43.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Form1.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\Form1.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Form1.cs [Design]",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T00:30:14.582Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Program.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\Program.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\Program.cs",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T22:33:41.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\App.config",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\App.config",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\App.config",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-28T22:28:25.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SqlCommandsExtention.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\SqlCommandsExtention.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\SqlCommandsExtention.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\SqlCommandsExtention.cs",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\SqlCommandsExtention.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:34:35.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\UserDTO.cs",
+              "RelativeDocumentMoniker": "CrudReflectionAndSPAndDTOTest\\UserDTO.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\CrudReflectionAndSPAndDTOTest\\CrudReflectionAndSPAndDTOTest\\UserDTO.cs",
+              "RelativeToolTip": "CrudReflectionAndSPAndDTOTest\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T20:51:57.973Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

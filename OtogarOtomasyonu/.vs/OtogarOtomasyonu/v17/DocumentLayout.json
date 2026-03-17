@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu\\otogarotomasyonu\\anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|solutionrelative:otogarotomasyonu\\anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu\\otogarotomasyonu\\biletalformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|solutionrelative:otogarotomasyonu\\biletalformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu\\otogarotomasyonu\\giris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|solutionrelative:otogarotomasyonu\\giris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu\\otogarotomasyonu\\kaydol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|solutionrelative:otogarotomasyonu\\kaydol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu\\otogarotomasyonu\\kaydol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|solutionrelative:otogarotomasyonu\\kaydol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu\\otogarotomasyonu\\kaydol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|solutionrelative:otogarotomasyonu\\kaydol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu\\otogarotomasyonu\\adminkaydol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{25484824-DED3-48B8-9BDC-5B02603CC7F1}|OtogarOtomasyonu\\OtogarOtomasyonu.csproj|solutionrelative:otogarotomasyonu\\adminkaydol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnaSayfa.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\AnaSayfa.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu\\AnaSayfa.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\AnaSayfa.cs [Design]",
+              "RelativeToolTip": "OtogarOtomasyonu\\AnaSayfa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:19:43.803Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BiletAlFormu.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\BiletAlFormu.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu\\BiletAlFormu.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\BiletAlFormu.cs [Design]",
+              "RelativeToolTip": "OtogarOtomasyonu\\BiletAlFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:19:41.084Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Giris.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\Giris.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu\\Giris.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\Giris.cs [Design]",
+              "RelativeToolTip": "OtogarOtomasyonu\\Giris.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:19:39.96Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KaydOl.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\KaydOl.Designer.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu\\KaydOl.Designer.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\KaydOl.Designer.cs",
+              "RelativeToolTip": "OtogarOtomasyonu\\KaydOl.Designer.cs",
+              "ViewState": "AgIAAAEBAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:18:12.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KaydOl.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\KaydOl.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu\\KaydOl.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\KaydOl.cs",
+              "RelativeToolTip": "OtogarOtomasyonu\\KaydOl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:17:53.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminKaydOl.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\AdminKaydOl.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu\\AdminKaydOl.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\AdminKaydOl.cs [Design]",
+              "RelativeToolTip": "OtogarOtomasyonu\\AdminKaydOl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:17:37.499Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KaydOl.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\KaydOl.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu\\KaydOl.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu\\OtogarOtomasyonu\\KaydOl.cs [Design]",
+              "RelativeToolTip": "OtogarOtomasyonu\\KaydOl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:17:32.068Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

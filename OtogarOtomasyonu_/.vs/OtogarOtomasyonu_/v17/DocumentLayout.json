@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu_\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C631ADA-C25D-4437-9B3F-601DC6E14CB6}|OtogarOtomasyonu_\\OtogarOtomasyonu_.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu_\\otogarotomasyonu_\\admingirisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2C631ADA-C25D-4437-9B3F-601DC6E14CB6}|OtogarOtomasyonu_\\OtogarOtomasyonu_.csproj|solutionrelative:otogarotomasyonu_\\admingirisformu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6933C910-851E-4BB7-B45F-293EF07459D9}|DAL\\DAL.csproj|d:\\c#\\desktop_apps\\otogarotomasyonu_\\dal\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6933C910-851E-4BB7-B45F-293EF07459D9}|DAL\\DAL.csproj|solutionrelative:dal\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminGirisFormu.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu_\\OtogarOtomasyonu_\\AdminGirisFormu.cs",
+              "RelativeDocumentMoniker": "OtogarOtomasyonu_\\AdminGirisFormu.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu_\\OtogarOtomasyonu_\\AdminGirisFormu.cs [Design]",
+              "RelativeToolTip": "OtogarOtomasyonu_\\AdminGirisFormu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:59:17.888Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu_\\DAL\\Repository\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Repository\\AdminRepository.cs",
+              "ToolTip": "D:\\c#\\Desktop_Apps\\OtogarOtomasyonu_\\DAL\\Repository\\AdminRepository.cs",
+              "RelativeToolTip": "DAL\\Repository\\AdminRepository.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:58:46.236Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

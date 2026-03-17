@@ -1,0 +1,17 @@
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\bin\Debug\net9.0\DLL.deps.json
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\bin\Debug\net9.0\DLL.runtimeconfig.json
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\bin\Debug\net9.0\DLL.dll
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\bin\Debug\net9.0\DLL.pdb
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\bin\Debug\net9.0\Entities.dll
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\bin\Debug\net9.0\Entities.pdb
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.csproj.AssemblyReference.cache
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.AssemblyInfoInputs.cache
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.AssemblyInfo.cs
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.csproj.CoreCompileInputs.cache
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.csproj.Up2Date
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.dll
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\refint\DLL.dll
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.pdb
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\DLL.genruntimeconfig.cache
+D:\c#\WinowsProjects\CrudWindowsProject\DLL\obj\Debug\net9.0\ref\DLL.dll

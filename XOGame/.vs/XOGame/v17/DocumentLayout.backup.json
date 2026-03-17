@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\ProgramlamaAdvicesProjects\\XOGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7B92B1-5AE1-4126-852A-1BBAA7521928}|XOGame.csproj|d:\\c#\\programlamaadvicesprojects\\xogame\\xogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7B92B1-5AE1-4126-852A-1BBAA7521928}|XOGame.csproj|solutionrelative:xogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7B92B1-5AE1-4126-852A-1BBAA7521928}|XOGame.csproj|d:\\c#\\programlamaadvicesprojects\\xogame\\xogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA7B92B1-5AE1-4126-852A-1BBAA7521928}|XOGame.csproj|solutionrelative:xogame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7B92B1-5AE1-4126-852A-1BBAA7521928}|XOGame.csproj|d:\\c#\\programlamaadvicesprojects\\xogame\\xogame.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7B92B1-5AE1-4126-852A-1BBAA7521928}|XOGame.csproj|solutionrelative:xogame.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XOGame.Designer.cs",
+              "DocumentMoniker": "D:\\c#\\ProgramlamaAdvicesProjects\\XOGame\\XOGame.Designer.cs",
+              "RelativeDocumentMoniker": "XOGame.Designer.cs",
+              "ToolTip": "D:\\c#\\ProgramlamaAdvicesProjects\\XOGame\\XOGame.Designer.cs",
+              "RelativeToolTip": "XOGame.Designer.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAswLUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T20:17:50.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XOGame.cs",
+              "DocumentMoniker": "D:\\c#\\ProgramlamaAdvicesProjects\\XOGame\\XOGame.cs",
+              "RelativeDocumentMoniker": "XOGame.cs",
+              "ToolTip": "D:\\c#\\ProgramlamaAdvicesProjects\\XOGame\\XOGame.cs",
+              "RelativeToolTip": "XOGame.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAA5wHYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:45:28.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XOGame.cs [Design]",
+              "DocumentMoniker": "D:\\c#\\ProgramlamaAdvicesProjects\\XOGame\\XOGame.cs",
+              "RelativeDocumentMoniker": "XOGame.cs",
+              "ToolTip": "D:\\c#\\ProgramlamaAdvicesProjects\\XOGame\\XOGame.cs [Design]",
+              "RelativeToolTip": "XOGame.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T19:42:23.837Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.csproj.AssemblyReference.cache
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.NormalPizza.PizzaOrder.resources
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.Properties.Resources.resources
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.csproj.GenerateResource.cache
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.csproj.CoreCompileInputs.cache
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\bin\Debug\Pizaa.exe.config
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\bin\Debug\Pizaa.exe
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\bin\Debug\Pizaa.pdb
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.exe
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.pdb
+D:\c#\ProgramlamaAdvicesProjects\Pizaa\obj\Debug\Pizaa.exe.config

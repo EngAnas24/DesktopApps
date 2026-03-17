@@ -1,0 +1,7 @@
+C:\Users\anasa\source\repos\SimpleCodeGenerator\SimpleCodeGenerator\obj\Debug\SimpleCodeGenerator.csprojAssemblyReference.cache
+C:\Users\anasa\source\repos\SimpleCodeGenerator\SimpleCodeGenerator\obj\Debug\SimpleCodeGenerator.csproj.CoreCompileInputs.cache
+C:\Users\anasa\source\repos\SimpleCodeGenerator\SimpleCodeGenerator\bin\Debug\SimpleCodeGenerator.exe.config
+C:\Users\anasa\source\repos\SimpleCodeGenerator\SimpleCodeGenerator\bin\Debug\SimpleCodeGenerator.exe
+C:\Users\anasa\source\repos\SimpleCodeGenerator\SimpleCodeGenerator\bin\Debug\SimpleCodeGenerator.pdb
+C:\Users\anasa\source\repos\SimpleCodeGenerator\SimpleCodeGenerator\obj\Debug\SimpleCodeGenerator.exe
+C:\Users\anasa\source\repos\SimpleCodeGenerator\SimpleCodeGenerator\obj\Debug\SimpleCodeGenerator.pdb
